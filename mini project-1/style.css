@@ -1,0 +1,114 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    margin: 0px;
+    padding: 0px;
+    background-image: url('../CSS/images/gym3.avif');
+    background-size: 100%;
+}
+.left{
+    display: inline-block;
+    position:absolute;
+    left: 60px;
+    top: 20px;
+    text-decoration: double;
+
+}
+
+.left img{
+    width: 80px;
+    font: size 20px;
+    text-align: center;
+    border-radius: 40px;
+    top: 60px;
+
+}
+.left div{
+    line-height: 20px;
+    font-size: 20px;
+    text-align: center;
+}
+.mid{
+    display: block;
+    width: 40%;
+    margin: 30px auto; 
+
+}
+.navbar{
+    display:inline-block ;
+}
+.navbar li{
+    display: inline-block;
+    font-size: 25px;
+
+}
+.navbar li a{
+    color: rgb(244, 167, 0);
+    text-decoration: none;
+    padding: 30px 10px;
+    font-size: 40px;
+}
+.navbar li a:hover, .navbar  li a.active{
+    text-decoration: underline;
+    color: rgb(171, 38, 38);
+}
+.right{
+    position: absolute;
+    right: 45px;
+    top: 70px;
+    display: inline-block;
+}
+.btn{
+    margin: 15px 26px;
+    background-color: rgb(37, 234, 2);
+    color: brown;
+    padding: 5px 10px;
+    border: 2px solid rgb(34, 36, 34);
+    border-radius: 20px;
+    font-size: 20px;
+    cursor: pointer;
+
+}
+ .btn:hover{
+    background-color: black;
+    color: brown;
+}
+.container{
+     border: 2px solid rgb(205, 208, 40) ;
+     margin: 75px 377px;
+     padding: 75px;
+     width: 40%;
+     border-radius: 5px;
+    opacity:0.9;
+
+}
+.form-group input{
+    text-align: center;
+    justify-content: center;
+    display: block;
+    width: 294px;
+    padding: 5px;
+   border: 2px solid rgb(242, 247, 241);
+   margin: 10px auto;
+  font-size: 25px;
+  border-radius: 5px;
+
+}
+input:hover{
+    color: brown;
+    background-color: white;
+}
+.container h1{
+    text-align: center;
+    font: size 30px; 
+}
+.container button{
+    display: block;
+    margin: 10px auto;
+    width: 300px;
+    padding: 5px;
+    border: 2px solid white;
+    font-size: 25px;
+    border-radius: 5px;
+
+}
